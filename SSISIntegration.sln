@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "SSISIntegration", "SSISIntegration\SSISIntegration.dtproj", "{39E7DC10-D37D-DA56-8EC1-8EBF32569D44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{39E7DC10-D37D-DA56-8EC1-8EBF32569D44}.Development|Default.ActiveCfg = Development
+		{39E7DC10-D37D-DA56-8EC1-8EBF32569D44}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A561B004-B456-43A3-97EC-228293E698FE}
+	EndGlobalSection
+EndGlobal
